@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf64d4c509e1a104fbdb25b218a42f68, type: 3}
+  m_Name: 1-Book 1
+  m_EditorClassIdentifier: 
+  TextList:
+  - "\uC548\uB155? \uC88B\uC740 \uD558\uB8E8\uB124!\n\uD589\uBCF5\uD55C \uD558\uB8E8
+    \uB418\uAE38 \uBC14\uB798!\n\uD589\uBCF5\uD574\uC838\uB77C!\n\uC57C\uD638~"
+  - "\uC548\uB155!\n\uBC18\uAC00\uC6CC!\n\uBB34\uC2A8 \uC77C\uC774\uC57C?\n\uC88B\uC740
+    \uC544\uCE68\uC774\uB124!\n\uC88B\uC740 \uC800\uB141\uC778\uAC00?\n\uC88B\uC740
+    \uC810\uC2EC\uC77C\uC218\uB3C4.."
+  - 'Hi!
+
+    Hello!
+
+    Welcome!
+
+    Have a nice day!!'
+  - "\t^^ / !!\n\n^^ \u2661"
+  - "\u3147<-<\n\n\uB09C \uC798\uAEBC\uC57C\n\uB0B4\uAC00 \uC5B4\uCA4C\uB2E4 \uC5EC\uAE30
+    \uC654\uB294\uC9C4 \uBAA8\uB974\uACA0\uC9C0\uB9CC\n\n\uC798\uC790"
+  - "\uC624\uC789?\n\uC5EC\uAE30\uAE4C\uC9C0 \uC628\uAC70\uC57C?\n\uBC18\uAC00\uC6CC!"
+  bookCoverColor: {r: 0.909804, g: 0.64705884, b: 0.47058827, a: 1}
+  bookInsideColor: {r: 1, g: 1, b: 1, a: 1}
+  bookTextColor: {r: 0, g: 0, b: 0, a: 1}

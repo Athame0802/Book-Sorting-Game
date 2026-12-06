@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf64d4c509e1a104fbdb25b218a42f68, type: 3}
+  m_Name: 1-Book 10
+  m_EditorClassIdentifier: 
+  TextList:
+  - "\uADF8\uAC70 \uC54C\uC544?\n\uC774\uAC70 \uBE44\uBC00\uC778\uB370, \uC0AC\uC2E4
+    \uB098 \uC88B\uC544\uD558\uB294 \uCC45\uC774 \uC788\uB2E4?\n\uB204\uAD6C\uB0D0\uBA74....."
+  - 
+  - "\uBE44\uBC00\uC774\uB77C \uC548\uC54C\uB824\uC904\uAC70\uC9C0\uB871"
+  bookCoverColor: {r: 0.9607844, g: 0.9607844, b: 0.9607844, a: 1}
+  bookInsideColor: {r: 0.9568628, g: 0.9568628, b: 0.9568628, a: 1}
+  bookTextColor: {r: 0.08235294, g: 0.08235294, b: 0.08235294, a: 1}
